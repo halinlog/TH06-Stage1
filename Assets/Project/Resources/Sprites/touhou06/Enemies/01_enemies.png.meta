@@ -1,0 +1,1043 @@
+fileFormatVersion: 2
+guid: 70d604cd9a669f04ea334c0eec9ec603
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2903536478295901835
+    second: 01_enemies_0
+  - first:
+      213: 7750149279245308973
+    second: 01_enemies_1
+  - first:
+      213: -3772344734276011756
+    second: 01_enemies_2
+  - first:
+      213: 2342512260828083565
+    second: 01_enemies_3
+  - first:
+      213: 6241407013842350562
+    second: 01_enemies_4
+  - first:
+      213: 7750783315230549511
+    second: 01_enemies_5
+  - first:
+      213: 5461614120620360317
+    second: 01_enemies_6
+  - first:
+      213: 4289445859889510226
+    second: 01_enemies_7
+  - first:
+      213: 2489648565230012610
+    second: 01_enemies_8
+  - first:
+      213: -4352695219983553282
+    second: 01_enemies_9
+  - first:
+      213: 8857155414542682008
+    second: 01_enemies_10
+  - first:
+      213: 7883168288028085276
+    second: 01_enemies_11
+  - first:
+      213: 792650955182946960
+    second: 01_enemies_12
+  - first:
+      213: -5539204412427912970
+    second: 01_enemies_13
+  - first:
+      213: 6763049753758994657
+    second: 01_enemies_14
+  - first:
+      213: -1930300442907481092
+    second: 01_enemies_15
+  - first:
+      213: -1746420818332297179
+    second: 01_enemies_16
+  - first:
+      213: -1483266607208023774
+    second: 01_enemies_17
+  - first:
+      213: -5090962510879923291
+    second: 01_enemies_18
+  - first:
+      213: 9191060852366362540
+    second: 01_enemies_19
+  - first:
+      213: -6464199318394678240
+    second: 01_enemies_20
+  - first:
+      213: 1839777288953157810
+    second: 01_enemies_21
+  - first:
+      213: -2750126430531255804
+    second: 01_enemies_22
+  - first:
+      213: -8219284399640071640
+    second: 01_enemies_23
+  - first:
+      213: -3942539296145702369
+    second: 01_enemies_24
+  - first:
+      213: -5283649316512314159
+    second: 01_enemies_25
+  - first:
+      213: 3015176586877998279
+    second: 01_enemies_26
+  - first:
+      213: 6166727882268626116
+    second: 01_enemies_27
+  - first:
+      213: -6017321974186737962
+    second: 01_enemies_28
+  - first:
+      213: -1726433297034742268
+    second: 01_enemies_29
+  - first:
+      213: -4490555647606155558
+    second: 01_enemies_30
+  - first:
+      213: -54085472761869484
+    second: 01_enemies_31
+  - first:
+      213: 3319533774284153447
+    second: 01_enemies_32
+  - first:
+      213: 4468776330001641047
+    second: 01_enemies_33
+  - first:
+      213: 8950568038615539814
+    second: 01_enemies_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_enemies_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 226
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86473d1b0f6b4820800000000000000
+      internalID: 2903536478295901835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 226
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d249aa915bf0e8b60800000000000000
+      internalID: 7750149279245308973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 226
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419b92f6370f5abc0800000000000000
+      internalID: -3772344734276011756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_3
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 226
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65b7a47d76428020800000000000000
+      internalID: 2342512260828083565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 224
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e174b65c9eed9650800000000000000
+      internalID: 6241407013842350562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 223
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706675b1c50509b60800000000000000
+      internalID: 7750783315230549511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_6
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 221
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7285d71b1d8bcb40800000000000000
+      internalID: 5461614120620360317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 220
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257fbf9784c278b30800000000000000
+      internalID: 4289445859889510226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 194
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8881aed220d8220800000000000000
+      internalID: 2489648565230012610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_9
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 194
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce65d42ce1893c0800000000000000
+      internalID: -4352695219983553282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_10
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 194
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8978e3c1cefeaea70800000000000000
+      internalID: 8857155414542682008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_11
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 194
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cc9888ac3a66d60800000000000000
+      internalID: 7883168288028085276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_12
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 192
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09abd8618df000b00800000000000000
+      internalID: 792650955182946960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 191
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f835f25feac023b0800000000000000
+      internalID: -5539204412427912970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_14
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 191
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0191b3bed2bdd50800000000000000
+      internalID: 6763049753758994657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_15
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 191
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb68be69f13635e0800000000000000
+      internalID: -1930300442907481092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 162
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528d4f6c48773c7e0800000000000000
+      internalID: -1746420818332297179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_17
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 162
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229ba2221e06a6be0800000000000000
+      internalID: -1483266607208023774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 162
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3eb26c1944959b0800000000000000
+      internalID: -5090962510879923291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_19
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 162
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7cb4e16253d8f70800000000000000
+      internalID: 9191060852366362540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_20
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 159
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02453cdf7fc8a46a0800000000000000
+      internalID: -6464199318394678240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_21
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 159
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b852ed52b3388910800000000000000
+      internalID: 1839777288953157810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_22
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 159
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40285cc059695d9d0800000000000000
+      internalID: -2750126430531255804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_23
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 159
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8223b8bd26c3fed80800000000000000
+      internalID: -8219284399640071640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 125
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12873c06694949c0800000000000000
+      internalID: -3942539296145702369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_25
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 134
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc4c8bc0f4bca6b0800000000000000
+      internalID: -5283649316512314159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 127
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c410f3712f08d920800000000000000
+      internalID: 3015176586877998279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_27
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 126
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc4e11165e949550800000000000000
+      internalID: 6166727882268626116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 127
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de727dab8d2e7ca0800000000000000
+      internalID: -6017321974186737962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_29
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 105
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40676d9301a7a08e0800000000000000
+      internalID: -1726433297034742268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_30
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 106
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad69f443e675ea1c0800000000000000
+      internalID: -4490555647606155558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_31
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 104
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b05809c89df3ff0800000000000000
+      internalID: -54085472761869484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_32
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 103
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7626e1c416a511e20800000000000000
+      internalID: 3319533774284153447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_33
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eeb624568440e30800000000000000
+      internalID: 4468776330001641047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_enemies_34
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660e4af753ec63c70800000000000000
+      internalID: 8950568038615539814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_enemies_0: 2903536478295901835
+      01_enemies_1: 7750149279245308973
+      01_enemies_10: 8857155414542682008
+      01_enemies_11: 7883168288028085276
+      01_enemies_12: 792650955182946960
+      01_enemies_13: -5539204412427912970
+      01_enemies_14: 6763049753758994657
+      01_enemies_15: -1930300442907481092
+      01_enemies_16: -1746420818332297179
+      01_enemies_17: -1483266607208023774
+      01_enemies_18: -5090962510879923291
+      01_enemies_19: 9191060852366362540
+      01_enemies_2: -3772344734276011756
+      01_enemies_20: -6464199318394678240
+      01_enemies_21: 1839777288953157810
+      01_enemies_22: -2750126430531255804
+      01_enemies_23: -8219284399640071640
+      01_enemies_24: -3942539296145702369
+      01_enemies_25: -5283649316512314159
+      01_enemies_26: 3015176586877998279
+      01_enemies_27: 6166727882268626116
+      01_enemies_28: -6017321974186737962
+      01_enemies_29: -1726433297034742268
+      01_enemies_3: 2342512260828083565
+      01_enemies_30: -4490555647606155558
+      01_enemies_31: -54085472761869484
+      01_enemies_32: 3319533774284153447
+      01_enemies_33: 4468776330001641047
+      01_enemies_34: 8950568038615539814
+      01_enemies_4: 6241407013842350562
+      01_enemies_5: 7750783315230549511
+      01_enemies_6: 5461614120620360317
+      01_enemies_7: 4289445859889510226
+      01_enemies_8: 2489648565230012610
+      01_enemies_9: -4352695219983553282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
