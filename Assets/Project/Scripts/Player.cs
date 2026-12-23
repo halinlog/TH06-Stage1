@@ -1,6 +1,7 @@
 ﻿using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Windows;
 
 public class Player : MonoBehaviour
 {
@@ -8,12 +9,19 @@ public class Player : MonoBehaviour
     Animator animator;
     SpriteRenderer spriteRenderer;
 
-    [SerializeField] float moveSpeed = 3f;
+    const float moveSpeed = 4f;
+    const float slowMoveSpeed = 2f;
+    [SerializeField] float speed;
+
+    Vector2 moveInput;
 
     const float rightLimit = 4f;
     const float leftLimit = -4f;
     const float upLimit = 4.5f;
     const float downLimit = -4.7f;
+
+    private bool isSlow;
+    private bool isAttack;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -25,6 +33,10 @@ public class Player : MonoBehaviour
 
     private void FixedUpdate()
     {
+        speed = isSlow ? slowMoveSpeed : moveSpeed;
+
+        rigidbody2D.linearVelocity = moveInput * speed;
+
         MoveLimit();
     }
 
@@ -36,17 +48,15 @@ public class Player : MonoBehaviour
 
     public void OnMove(InputValue inputValue)
     {
-        Vector2 input = inputValue.Get<Vector2>();
+        moveInput = inputValue.Get<Vector2>();
 
-        rigidbody2D.linearVelocity = input * moveSpeed;
-
-        if(input.x > 0)
+        if(moveInput.x > 0)
         {
             animator.SetBool("isMove", true);
             spriteRenderer.flipX = true;
 
         }
-        else if(input.x < 0)
+        else if(moveInput.x < 0)
         {
             animator.SetBool("isMove", true);
             spriteRenderer.flipX = false;
@@ -56,6 +66,25 @@ public class Player : MonoBehaviour
             animator.SetBool("isMove", false);
             spriteRenderer.flipX = false;
         }
+    }
+
+    public void OnShoot(InputValue inputValue)
+    {
+        isAttack = inputValue.isPressed;
+        Debug.Log(isAttack);
+    }
+
+    public void OnBomb(InputValue inputValue)
+    {
+        if (inputValue.isPressed)
+        {
+            Debug.Log("Bomb!!");
+        }
+    }
+
+    public void OnSlowMode(InputValue inputValue)
+    {
+        isSlow = inputValue.isPressed;
     }
 
     private void MoveLimit()
