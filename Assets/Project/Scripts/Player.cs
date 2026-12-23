@@ -5,6 +5,8 @@ using UnityEngine.InputSystem;
 public class Player : MonoBehaviour
 {
     Rigidbody2D rigidbody2D;
+    Animator animator;
+    SpriteRenderer spriteRenderer;
 
     [SerializeField] float moveSpeed = 3f;
 
@@ -17,9 +19,46 @@ public class Player : MonoBehaviour
     void Start()
     {
         rigidbody2D = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     private void FixedUpdate()
+    {
+        MoveLimit();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+    }
+
+    public void OnMove(InputValue inputValue)
+    {
+        Vector2 input = inputValue.Get<Vector2>();
+
+        rigidbody2D.linearVelocity = input * moveSpeed;
+
+        if(input.x > 0)
+        {
+            animator.SetBool("isMove", true);
+            spriteRenderer.flipX = true;
+
+        }
+        else if(input.x < 0)
+        {
+            animator.SetBool("isMove", true);
+            spriteRenderer.flipX = false;
+        }
+        else
+        {
+            animator.SetBool("isMove", false);
+            spriteRenderer.flipX = false;
+        }
+    }
+
+    private void MoveLimit()
     {
         Vector2 playerPosition = rigidbody2D.position;
 
@@ -41,18 +80,5 @@ public class Player : MonoBehaviour
             playerPosition.y = downLimit;
         }
         rigidbody2D.position = playerPosition;
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
-
-    public void OnMove(InputValue inputValue)
-    {
-        Vector2 input = inputValue.Get<Vector2>();
-
-        rigidbody2D.linearVelocity = input * moveSpeed;
     }
 }

@@ -73,7 +73,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -113,7 +113,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -154,12 +154,12 @@ TextureImporter:
       name: 08_reimu_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 207
-        width: 25
-        height: 45
+        x: 3
+        y: 208
+        width: 23
+        height: 43
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -176,12 +176,12 @@ TextureImporter:
       name: 08_reimu_1
       rect:
         serializedVersion: 2
-        x: 34
-        y: 207
-        width: 24
-        height: 44
+        x: 35
+        y: 208
+        width: 22
+        height: 42
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -198,12 +198,12 @@ TextureImporter:
       name: 08_reimu_2
       rect:
         serializedVersion: 2
-        x: 67
-        y: 208
-        width: 25
-        height: 43
+        x: 68
+        y: 209
+        width: 23
+        height: 41
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -220,12 +220,12 @@ TextureImporter:
       name: 08_reimu_3
       rect:
         serializedVersion: 2
-        x: 99
-        y: 206
-        width: 27
-        height: 46
+        x: 100
+        y: 207
+        width: 25
+        height: 44
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -239,13 +239,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_4
+      name: 08_reimu_bullet_1
       rect:
         serializedVersion: 2
-        x: 125
-        y: 204
-        width: 69
-        height: 52
+        x: 129
+        y: 240
+        width: 14
+        height: 15
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -261,15 +261,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_5
+      name: 08_reimu_bullet_10
       rect:
         serializedVersion: 2
-        x: 195
-        y: 208
-        width: 10
-        height: 47
+        x: 196
+        y: 209
+        width: 8
+        height: 45
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -283,15 +283,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_6
+      name: 08_reimu_4
       rect:
         serializedVersion: 2
-        x: 2
-        y: 161
-        width: 24
-        height: 43
+        x: 3
+        y: 162
+        width: 22
+        height: 41
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,15 +305,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_7
+      name: 08_reimu_5
       rect:
         serializedVersion: 2
-        x: 35
-        y: 159
-        width: 25
-        height: 44
+        x: 36
+        y: 160
+        width: 23
+        height: 42
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -327,13 +327,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_8
+      name: 08_reimu_6
       rect:
         serializedVersion: 2
-        x: 63
-        y: 95
-        width: 66
-        height: 109
+        x: 70
+        y: 161
+        width: 23
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -349,15 +349,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_9
+      name: 08_reimu_8
       rect:
         serializedVersion: 2
-        x: 135
-        y: 159
-        width: 25
-        height: 45
+        x: 136
+        y: 160
+        width: 23
+        height: 43
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,15 +371,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_10
+      name: 08_reimu_9
       rect:
         serializedVersion: 2
-        x: 167
-        y: 159
-        width: 24
-        height: 45
+        x: 168
+        y: 160
+        width: 22
+        height: 43
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,15 +393,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_11
+      name: 08_reimu_10
       rect:
         serializedVersion: 2
-        x: 199
-        y: 159
-        width: 24
-        height: 45
+        x: 200
+        y: 160
+        width: 22
+        height: 43
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -415,15 +415,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 08_reimu_12
+      name: 08_reimu_11
       rect:
         serializedVersion: 2
-        x: 7
-        y: 102
-        width: 51
-        height: 51
+        x: 8
+        y: 103
+        width: 49
+        height: 49
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -436,11 +436,209 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 08_reimu_7
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 160
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a09bc30a09caa4a937853a5bc0d636
+      internalID: -827806277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 240
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76daefbd7bbd3ab448060ebd81c0e1ce
+      internalID: 588469792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 240
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce666091d423e3439c1449bcbfee4cc
+      internalID: -970684682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_4
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 240
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41b6886d0a7c9e34098fa3d0c469253e
+      internalID: -1871124296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e22f6bd426fb84b90ec588c3383f55
+      internalID: 764968848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 223
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 878ccb193e38169438af96308719e28f
+      internalID: 997595892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_8
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 223
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693b4a8dc835a3a43936d9cf944c4f72
+      internalID: 720542700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_5
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 223
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aef6ca43150f1446bb424a0a2bc55ec
+      internalID: -2102849145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_reimu_bullet_9
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 207
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb595e0e15a9c146a1ea84165b748b3
+      internalID: 2136699750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2c1aed1827160c24ab84f6dd5caeb107
     internalID: 0
     vertices: []
     indices: 
@@ -448,21 +646,32 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       08_reimu_0: -3775395357844234056
       08_reimu_1: -2275042712717205477
-      08_reimu_10: 3993157889895809824
-      08_reimu_11: -8433369377398046280
-      08_reimu_12: 2926623030591749327
+      08_reimu_10: -8433369377398046280
+      08_reimu_11: 2926623030591749327
       08_reimu_2: -880698608287807567
       08_reimu_3: -121592109348191270
-      08_reimu_4: 1674829578879147461
-      08_reimu_5: 8442514781985167929
-      08_reimu_6: 7136512052457368160
-      08_reimu_7: -1639860766418429792
-      08_reimu_8: 3051689152362930673
-      08_reimu_9: 1437200048846206576
+      08_reimu_4: 7136512052457368160
+      08_reimu_5: -1639860766418429792
+      08_reimu_6: 3051689152362930673
+      08_reimu_7: -827806277
+      08_reimu_8: 1437200048846206576
+      08_reimu_9: 3993157889895809824
+      08_reimu_bullet_1: 1674829578879147461
+      08_reimu_bullet_10: 8442514781985167929
+      08_reimu_bullet_2: 588469792
+      08_reimu_bullet_3: -970684682
+      08_reimu_bullet_4: -1871124296
+      08_reimu_bullet_5: -2102849145
+      08_reimu_bullet_6: 764968848
+      08_reimu_bullet_7: 997595892
+      08_reimu_bullet_8: 720542700
+      08_reimu_bullet_9: 2136699750
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
