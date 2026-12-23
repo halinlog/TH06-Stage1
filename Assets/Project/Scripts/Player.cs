@@ -10,10 +10,10 @@ public class Player : MonoBehaviour
 
     [SerializeField] float moveSpeed = 3f;
 
-    const float rightLimit = 4.2f;
-    const float leftLimit = -4.2f;
-    const float upLimit = 5f;
-    const float downLimit = -5f;
+    const float rightLimit = 4f;
+    const float leftLimit = -4f;
+    const float upLimit = 4.5f;
+    const float downLimit = -4.7f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
