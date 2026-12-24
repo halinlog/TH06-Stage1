@@ -1,13 +1,28 @@
-﻿using Unity.VisualScripting;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Windows;
 
 public class Player : MonoBehaviour
 {
     Rigidbody2D rigidbody2D;
     Animator animator;
     SpriteRenderer spriteRenderer;
+
+    // 피격점
+    [SerializeField] SpriteRenderer hitpoint;
+    
+
+    // 보조무기
+    public GameObject leftSubWeapon;
+    public GameObject rightSubWeapon;
+    const float basicSpeed = 250f;
+    const float slowTurnSpeed = 200f;
+    [SerializeField] float turnSpeed;
+
+    const float radiusX = 0.26f;
+    const float radiusY = 0.4f;
+    const float transitionSpeed = 350f;
+
+    float currentAngle = 0f;
 
     const float moveSpeed = 4f;
     const float slowMoveSpeed = 2f;
@@ -33,9 +48,7 @@ public class Player : MonoBehaviour
 
     private void FixedUpdate()
     {
-        speed = isSlow ? slowMoveSpeed : moveSpeed;
-
-        rigidbody2D.linearVelocity = moveInput * speed;
+        Move();
 
         MoveLimit();
     }
@@ -43,7 +56,15 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        SubWeaponTurn();
+        SubWeaponMove();
+    }
 
+    private void Move()
+    {
+        speed = isSlow ? slowMoveSpeed : moveSpeed;
+
+        rigidbody2D.linearVelocity = moveInput * speed;
     }
 
     public void OnMove(InputValue inputValue)
@@ -85,6 +106,14 @@ public class Player : MonoBehaviour
     public void OnSlowMode(InputValue inputValue)
     {
         isSlow = inputValue.isPressed;
+        if(isSlow == true)
+        {
+            hitpoint.enabled = true;
+        }
+        else if(isSlow == false)
+        {
+            hitpoint.enabled = false;
+        }
     }
 
     private void MoveLimit()
@@ -109,5 +138,32 @@ public class Player : MonoBehaviour
             playerPosition.y = downLimit;
         }
         rigidbody2D.position = playerPosition;
+    }
+
+    private void SubWeaponTurn()
+    {
+        turnSpeed = isSlow ? slowTurnSpeed : basicSpeed;
+
+        leftSubWeapon.transform.Rotate(0f, 0f, turnSpeed * Time.deltaTime);
+        rightSubWeapon.transform.Rotate(0f, 0f, -1 * turnSpeed * Time.deltaTime);
+    }
+
+    private void SubWeaponMove()
+    {
+        float targetAngle = isSlow ? 75f : 0f;
+
+        currentAngle = Mathf.MoveTowards(
+            currentAngle,
+            targetAngle,
+            transitionSpeed * Time.deltaTime
+        );
+
+        float radian = currentAngle * Mathf.Deg2Rad;
+
+        float x = radiusX * Mathf.Cos(radian);
+        float y = radiusY * Mathf.Sin(radian);
+
+        leftSubWeapon.transform.localPosition = new Vector3(-x, y, 0f);
+        rightSubWeapon.transform.localPosition = new Vector3(x, y, 0f);
     }
 }
