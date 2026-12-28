@@ -11,7 +11,7 @@ public class PoolManager : MonoBehaviour
     public enum ObjectType
     {
         PlayerMainWeapon,
-        PlayerSubWeapon
+        playerSubWeapon
     };
 
     private GameObject GetPrefabForType(ObjectType type)
@@ -20,7 +20,7 @@ public class PoolManager : MonoBehaviour
         {
             case ObjectType.PlayerMainWeapon:
                 return playerMainWeaponPrefab;
-            case ObjectType.PlayerSubWeapon:
+            case ObjectType.playerSubWeapon:
                 return playerSubPrefab;
         }
         return null;
@@ -32,7 +32,7 @@ public class PoolManager : MonoBehaviour
         {
             case ObjectType.PlayerMainWeapon:
                 return playerMainWeapons;
-            case ObjectType.PlayerSubWeapon:
+            case ObjectType.playerSubWeapon:
                 return playerSubWeapons;
         }
         return null;
