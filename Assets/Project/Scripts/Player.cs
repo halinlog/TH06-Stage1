@@ -9,7 +9,9 @@ public class Player : MonoBehaviour
 
     // 피격점
     [SerializeField] SpriteRenderer hitpoint;
-    
+
+    // 공격
+    PlayerAttack playerAttack;
 
     // 보조무기
     public GameObject leftSubWeapon;
@@ -36,7 +38,11 @@ public class Player : MonoBehaviour
     const float downLimit = -4.7f;
 
     private bool isSlow;
-    private bool isAttack;
+
+    private void Awake()
+    {
+        playerAttack = GetComponent<PlayerAttack>();
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -91,8 +97,7 @@ public class Player : MonoBehaviour
 
     public void OnShoot(InputValue inputValue)
     {
-        isAttack = inputValue.isPressed;
-        Debug.Log(isAttack);
+        playerAttack.SetShoot(inputValue.isPressed);
     }
 
     public void OnBomb(InputValue inputValue)
