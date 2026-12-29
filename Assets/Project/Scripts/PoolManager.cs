@@ -5,8 +5,8 @@ public class PoolManager : MonoBehaviour
 {
     [SerializeField] GameObject playerMainWeaponPrefab;
     [SerializeField] GameObject playerSubPrefab;
-    List<GameObject> playerMainWeapons = new List<GameObject>(10);
-    List<GameObject> playerSubWeapons = new List<GameObject>(6);
+    List<GameObject> playerMainWeapons = new List<GameObject>(64);
+    List<GameObject> playerSubWeapons = new List<GameObject>(64);
 
     public enum ObjectType
     {

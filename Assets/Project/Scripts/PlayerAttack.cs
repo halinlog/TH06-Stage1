@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using UnityEngine.Analytics;
 
 public class PlayerAttack : MonoBehaviour
 {
@@ -6,15 +7,19 @@ public class PlayerAttack : MonoBehaviour
     private float fireDelay = 0.1f;
     private float fireTimer;
 
+    //[SerializeField] int testLevel;
+    
     [SerializeField] GameObject playerBullet;
     [SerializeField] Transform attackPoint;
 
     GameManager gameManager;
+    PlayerPower playerPower;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         gameManager = GameManager.instance;
+        playerPower = GetComponent<PlayerPower>();
     }
 
     // Update is called once per frame
@@ -40,7 +45,54 @@ public class PlayerAttack : MonoBehaviour
     private void Shoot()
     {
         fireTimer = fireDelay;
+
+        Debug.Log("Now Level : " + playerPower.PowerLevel);
+
+        switch (playerPower.PowerLevel)
+        {
+            case 1:
+                SpawnBullet(attackPoint.position, 0f);
+                break;
+            case 2:
+                SpawnBullet(attackPoint.position, 0f);
+                break;
+            case 3:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+            case 4:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, 0f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+            case 5:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, 0f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+            case 6:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, 0f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+            case 7:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, 0f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+            case 8:
+            case 9:
+                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, -4f);
+                SpawnBullet(attackPoint.position, 4f);
+                SpawnBullet(attackPoint.position, 8f);
+                break;
+        }
+    }
+
+    private void SpawnBullet(Vector3 position, float angle)
+    {
         GameObject bulletObj = gameManager.poolManager.RequestAttackObject(PoolManager.ObjectType.PlayerMainWeapon);
-        bulletObj.transform.SetPositionAndRotation(attackPoint.position, attackPoint.rotation);
+        bulletObj.transform.SetPositionAndRotation(position, Quaternion.Euler(0f, 0f, angle));
     }
 }

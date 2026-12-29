@@ -1,5 +1,6 @@
 ﻿using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class PlayerBullet : MonoBehaviour
 {
@@ -24,7 +25,7 @@ public class PlayerBullet : MonoBehaviour
         {
             gameObject.SetActive(false);
         }
-        TurnBullet();
+        //TurnBullet();
         MoveBullet();
     }
 
@@ -35,6 +36,6 @@ public class PlayerBullet : MonoBehaviour
 
     private void MoveBullet()
     {
-        rigidbody.linearVelocity = Vector2.up * moveSpeed;
+        rigidbody.linearVelocity = transform.up * moveSpeed;
     }
 }
