@@ -33,8 +33,6 @@ public class PlayerPower : MonoBehaviour
         return powerLevel;
     }
 
-    
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

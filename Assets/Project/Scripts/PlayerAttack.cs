@@ -1,5 +1,4 @@
 ﻿using UnityEngine;
-using UnityEngine.Analytics;
 
 public class PlayerAttack : MonoBehaviour
 {
@@ -57,35 +56,35 @@ public class PlayerAttack : MonoBehaviour
                 SpawnBullet(attackPoint.position, 0f);
                 break;
             case 3:
-                SpawnBullet(attackPoint.position, -8f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position + Vector3.left * 0.2f, 0f);
+                SpawnBullet(attackPoint.position + Vector3.right * 0.2f, 0f);
                 break;
             case 4:
-                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, -5f);
                 SpawnBullet(attackPoint.position, 0f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position, 5f);
                 break;
             case 5:
-                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, -5f);
                 SpawnBullet(attackPoint.position, 0f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position, 5f);
                 break;
             case 6:
-                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, -5f);
                 SpawnBullet(attackPoint.position, 0f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position, 5f);
                 break;
             case 7:
-                SpawnBullet(attackPoint.position, -8f);
+                SpawnBullet(attackPoint.position, -5f);
                 SpawnBullet(attackPoint.position, 0f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position, 5f);
                 break;
             case 8:
             case 9:
-                SpawnBullet(attackPoint.position, -8f);
-                SpawnBullet(attackPoint.position, -4f);
-                SpawnBullet(attackPoint.position, 4f);
-                SpawnBullet(attackPoint.position, 8f);
+                SpawnBullet(attackPoint.position + Vector3.right * 0.25f, -5f);
+                SpawnBullet(attackPoint.position + Vector3.left * 0.2f, 0f);
+                SpawnBullet(attackPoint.position + Vector3.right * 0.2f, 0f);
+                SpawnBullet(attackPoint.position + Vector3.left * 0.25f, 5f);
                 break;
         }
     }

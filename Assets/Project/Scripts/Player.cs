@@ -12,6 +12,7 @@ public class Player : MonoBehaviour
 
     // 공격
     PlayerAttack playerAttack;
+    PlayerPower playerPower;
 
     // 보조무기
     public GameObject leftSubWeapon;
@@ -25,7 +26,9 @@ public class Player : MonoBehaviour
     const float transitionSpeed = 350f;
 
     float currentAngle = 0f;
+    private bool isSubWeaponActive = false;
 
+    // 이동
     const float moveSpeed = 4f;
     const float slowMoveSpeed = 2f;
     [SerializeField] float speed;
@@ -42,6 +45,7 @@ public class Player : MonoBehaviour
     private void Awake()
     {
         playerAttack = GetComponent<PlayerAttack>();
+        playerPower = GetComponent<PlayerPower>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -62,8 +66,18 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        SubWeaponTurn();
-        SubWeaponMove();
+        CheckPowerLevel();
+
+        if (isSubWeaponActive)
+        {
+            if(!leftSubWeapon.activeInHierarchy && !rightSubWeapon.activeInHierarchy)
+            {
+                leftSubWeapon.SetActive(true);
+                rightSubWeapon.SetActive(true);
+            }
+            SubWeaponTurn();
+            SubWeaponMove();
+        }
     }
 
     private void Move()
@@ -170,5 +184,13 @@ public class Player : MonoBehaviour
 
         leftSubWeapon.transform.localPosition = new Vector3(-x, y, 0f);
         rightSubWeapon.transform.localPosition = new Vector3(x, y, 0f);
+    }
+
+    private void CheckPowerLevel()
+    {
+        if (playerPower.PowerLevel >= 2)
+            isSubWeaponActive = true;
+        else
+            isSubWeaponActive = false;
     }
 }

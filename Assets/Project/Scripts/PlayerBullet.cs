@@ -1,6 +1,4 @@
-﻿using Unity.VisualScripting;
-using UnityEngine;
-using UnityEngine.UIElements;
+﻿using UnityEngine;
 
 public class PlayerBullet : MonoBehaviour
 {
@@ -24,6 +22,7 @@ public class PlayerBullet : MonoBehaviour
         if (!spriteRenderer.isVisible)
         {
             gameObject.SetActive(false);
+            return;
         }
         //TurnBullet();
         MoveBullet();
